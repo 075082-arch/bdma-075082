@@ -1,0 +1,25 @@
+{
+  "all_checks_passed": true,
+  "reconciliation": {
+    "document_count": {
+      "cleaned_csv": 119208,
+      "mongodb": 119208,
+      "match": true
+    },
+    "total_booking_value_eur": {
+      "cleaned_csv": 42708813.15,
+      "mongodb": 42708813.15,
+      "match": true
+    },
+    "canceled_count": {
+      "cleaned_csv": 44198,
+      "mongodb": 44198,
+      "match": true
+    },
+    "completed_checkout_count": {
+      "cleaned_csv": 75010,
+      "mongodb": 75010,
+      "match": true
+    }
+  }
+}

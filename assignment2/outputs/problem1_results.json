@@ -1,0 +1,377 @@
+{
+  "problem": "Problem 1 - Cancellation Revenue Leakage by Market Segment and Lead-Time Window",
+  "volume_floor_applied": 100,
+  "population_scope": {
+    "total_clean_documents_in_db": 119208,
+    "excluded_complimentary_or_zero_night_or_null_segment": 1812,
+    "analyzed_paid_bookings": 117396,
+    "internal_split_reconciles": true
+  },
+  "population_summary": {
+    "analyzed_bookings": 117396,
+    "analyzed_canceled_bookings": 44008,
+    "overall_cancellation_rate_pct": 37.49,
+    "analyzed_gross_revenue_eur": 42708765.15,
+    "analyzed_canceled_revenue_eur": 16721789.12
+  },
+  "ranked_segments_top_to_bottom": [
+    {
+      "total_bookings": 13215,
+      "canceled_bookings": 5903,
+      "market_segment": "Online TA",
+      "lead_time_bucket": "91-180 days",
+      "cancellation_rate_pct": 44.67,
+      "gross_booked_revenue_eur": 6730376.11,
+      "canceled_revenue_eur": 3180935.09,
+      "revenue_leakage_pct": 47.26,
+      "avg_adr_eur": 121.99,
+      "non_refund_share_pct": 0.08
+    },
+    {
+      "total_bookings": 16389,
+      "canceled_bookings": 6521,
+      "market_segment": "Online TA",
+      "lead_time_bucket": "31-90 days",
+      "cancellation_rate_pct": 39.79,
+      "gross_booked_revenue_eur": 7057310.36,
+      "canceled_revenue_eur": 2968543.65,
+      "revenue_leakage_pct": 42.06,
+      "avg_adr_eur": 118.72,
+      "non_refund_share_pct": 0.0
+    },
+    {
+      "total_bookings": 7488,
+      "canceled_bookings": 4016,
+      "market_segment": "Online TA",
+      "lead_time_bucket": "181+ days",
+      "cancellation_rate_pct": 53.63,
+      "gross_booked_revenue_eur": 4097379.01,
+      "canceled_revenue_eur": 2327672.32,
+      "revenue_leakage_pct": 56.81,
+      "avg_adr_eur": 113.69,
+      "non_refund_share_pct": 0.2
+    },
+    {
+      "total_bookings": 10851,
+      "canceled_bookings": 3495,
+      "market_segment": "Online TA",
+      "lead_time_bucket": "8-30 days",
+      "cancellation_rate_pct": 32.21,
+      "gross_booked_revenue_eur": 4081261.66,
+      "canceled_revenue_eur": 1497195.03,
+      "revenue_leakage_pct": 36.68,
+      "avg_adr_eur": 121.41,
+      "non_refund_share_pct": 0.02
+    },
+    {
+      "total_bookings": 9016,
+      "canceled_bookings": 6479,
+      "market_segment": "Groups",
+      "lead_time_bucket": "181+ days",
+      "cancellation_rate_pct": 71.86,
+      "gross_booked_revenue_eur": 2037011.96,
+      "canceled_revenue_eur": 1336419.11,
+      "revenue_leakage_pct": 65.61,
+      "avg_adr_eur": 74.91,
+      "non_refund_share_pct": 56.27
+    },
+    {
+      "total_bookings": 7160,
+      "canceled_bookings": 3314,
+      "market_segment": "Offline TA/TO",
+      "lead_time_bucket": "181+ days",
+      "cancellation_rate_pct": 46.28,
+      "gross_booked_revenue_eur": 2621437.16,
+      "canceled_revenue_eur": 966442.34,
+      "revenue_leakage_pct": 36.87,
+      "avg_adr_eur": 92.26,
+      "non_refund_share_pct": 33.1
+    },
+    {
+      "total_bookings": 6516,
+      "canceled_bookings": 2510,
+      "market_segment": "Offline TA/TO",
+      "lead_time_bucket": "91-180 days",
+      "cancellation_rate_pct": 38.52,
+      "gross_booked_revenue_eur": 2651458.64,
+      "canceled_revenue_eur": 853092.9,
+      "revenue_leakage_pct": 32.17,
+      "avg_adr_eur": 93.03,
+      "non_refund_share_pct": 24.57
+    },
+    {
+      "total_bookings": 4498,
+      "canceled_bookings": 2887,
+      "market_segment": "Groups",
+      "lead_time_bucket": "91-180 days",
+      "cancellation_rate_pct": 64.18,
+      "gross_booked_revenue_eur": 1203063.36,
+      "canceled_revenue_eur": 815598.25,
+      "revenue_leakage_pct": 67.79,
+      "avg_adr_eur": 88.35,
+      "non_refund_share_pct": 53.09
+    },
+    {
+      "total_bookings": 3885,
+      "canceled_bookings": 2062,
+      "market_segment": "Groups",
+      "lead_time_bucket": "31-90 days",
+      "cancellation_rate_pct": 53.08,
+      "gross_booked_revenue_eur": 925078.26,
+      "canceled_revenue_eur": 506189.94,
+      "revenue_leakage_pct": 54.72,
+      "avg_adr_eur": 83.06,
+      "non_refund_share_pct": 37.12
+    },
+    {
+      "total_bookings": 5770,
+      "canceled_bookings": 1694,
+      "market_segment": "Offline TA/TO",
+      "lead_time_bucket": "31-90 days",
+      "cancellation_rate_pct": 29.36,
+      "gross_booked_revenue_eur": 1856675.83,
+      "canceled_revenue_eur": 491267.66,
+      "revenue_leakage_pct": 26.46,
+      "avg_adr_eur": 87.38,
+      "non_refund_share_pct": 14.18
+    },
+    {
+      "total_bookings": 2361,
+      "canceled_bookings": 489,
+      "market_segment": "Direct",
+      "lead_time_bucket": "31-90 days",
+      "cancellation_rate_pct": 20.71,
+      "gross_booked_revenue_eur": 1308599.98,
+      "canceled_revenue_eur": 277655.32,
+      "revenue_leakage_pct": 21.22,
+      "avg_adr_eur": 129.83,
+      "non_refund_share_pct": 0.0
+    },
+    {
+      "total_bookings": 8146,
+      "canceled_bookings": 784,
+      "market_segment": "Online TA",
+      "lead_time_bucket": "0-7 days",
+      "cancellation_rate_pct": 9.62,
+      "gross_booked_revenue_eur": 1968458.06,
+      "canceled_revenue_eur": 253300.02,
+      "revenue_leakage_pct": 12.87,
+      "avg_adr_eur": 109.4,
+      "non_refund_share_pct": 0.34
+    },
+    {
+      "total_bookings": 1810,
+      "canceled_bookings": 352,
+      "market_segment": "Direct",
+      "lead_time_bucket": "91-180 days",
+      "cancellation_rate_pct": 19.45,
+      "gross_booked_revenue_eur": 1259424.53,
+      "canceled_revenue_eur": 247067.1,
+      "revenue_leakage_pct": 19.62,
+      "avg_adr_eur": 136.0,
+      "non_refund_share_pct": 0.55
+    },
+    {
+      "total_bookings": 2275,
+      "canceled_bookings": 441,
+      "market_segment": "Direct",
+      "lead_time_bucket": "8-30 days",
+      "cancellation_rate_pct": 19.38,
+      "gross_booked_revenue_eur": 975397.96,
+      "canceled_revenue_eur": 244845.64,
+      "revenue_leakage_pct": 25.1,
+      "avg_adr_eur": 125.73,
+      "non_refund_share_pct": 0.31
+    },
+    {
+      "total_bookings": 837,
+      "canceled_bookings": 213,
+      "market_segment": "Direct",
+      "lead_time_bucket": "181+ days",
+      "cancellation_rate_pct": 25.45,
+      "gross_booked_revenue_eur": 583906.7,
+      "canceled_revenue_eur": 136126.23,
+      "revenue_leakage_pct": 23.31,
+      "avg_adr_eur": 124.81,
+      "non_refund_share_pct": 0.0
+    },
+    {
+      "total_bookings": 2593,
+      "canceled_bookings": 528,
+      "market_segment": "Offline TA/TO",
+      "lead_time_bucket": "8-30 days",
+      "cancellation_rate_pct": 20.36,
+      "gross_booked_revenue_eur": 687894.09,
+      "canceled_revenue_eur": 128981.34,
+      "revenue_leakage_pct": 18.75,
+      "avg_adr_eur": 80.85,
+      "non_refund_share_pct": 7.98
+    },
+    {
+      "total_bookings": 1519,
+      "canceled_bookings": 533,
+      "market_segment": "Groups",
+      "lead_time_bucket": "8-30 days",
+      "cancellation_rate_pct": 35.09,
+      "gross_booked_revenue_eur": 384527.75,
+      "canceled_revenue_eur": 123770.83,
+      "revenue_leakage_pct": 32.19,
+      "avg_adr_eur": 86.61,
+      "non_refund_share_pct": 15.14
+    },
+    {
+      "total_bookings": 5078,
+      "canceled_bookings": 408,
+      "market_segment": "Direct",
+      "lead_time_bucket": "0-7 days",
+      "cancellation_rate_pct": 8.03,
+      "gross_booked_revenue_eur": 963923.05,
+      "canceled_revenue_eur": 87715.53,
+      "revenue_leakage_pct": 9.1,
+      "avg_adr_eur": 100.77,
+      "non_refund_share_pct": 0.04
+    },
+    {
+      "total_bookings": 871,
+      "canceled_bookings": 343,
+      "market_segment": "Corporate",
+      "lead_time_bucket": "31-90 days",
+      "cancellation_rate_pct": 39.38,
+      "gross_booked_revenue_eur": 175636.65,
+      "canceled_revenue_eur": 77319.22,
+      "revenue_leakage_pct": 44.02,
+      "avg_adr_eur": 72.55,
+      "non_refund_share_pct": 16.65
+    },
+    {
+      "total_bookings": 1845,
+      "canceled_bookings": 224,
+      "market_segment": "Offline TA/TO",
+      "lead_time_bucket": "0-7 days",
+      "cancellation_rate_pct": 12.14,
+      "gross_booked_revenue_eur": 328784.37,
+      "canceled_revenue_eur": 47173.91,
+      "revenue_leakage_pct": 14.35,
+      "avg_adr_eur": 70.14,
+      "non_refund_share_pct": 0.49
+    },
+    {
+      "total_bookings": 1351,
+      "canceled_bookings": 236,
+      "market_segment": "Corporate",
+      "lead_time_bucket": "8-30 days",
+      "cancellation_rate_pct": 17.47,
+      "gross_booked_revenue_eur": 226231.45,
+      "canceled_revenue_eur": 44940.23,
+      "revenue_leakage_pct": 19.86,
+      "avg_adr_eur": 74.21,
+      "non_refund_share_pct": 3.55
+    },
+    {
+      "total_bookings": 263,
+      "canceled_bookings": 150,
+      "market_segment": "Corporate",
+      "lead_time_bucket": "91-180 days",
+      "cancellation_rate_pct": 57.03,
+      "gross_booked_revenue_eur": 54205.11,
+      "canceled_revenue_eur": 33476.0,
+      "revenue_leakage_pct": 61.76,
+      "avg_adr_eur": 87.27,
+      "non_refund_share_pct": 29.28
+    },
+    {
+      "total_bookings": 2679,
+      "canceled_bookings": 235,
+      "market_segment": "Corporate",
+      "lead_time_bucket": "0-7 days",
+      "cancellation_rate_pct": 8.77,
+      "gross_booked_revenue_eur": 299298.05,
+      "canceled_revenue_eur": 32024.62,
+      "revenue_leakage_pct": 10.7,
+      "avg_adr_eur": 65.82,
+      "non_refund_share_pct": 1.61
+    },
+    {
+      "total_bookings": 639,
+      "canceled_bookings": 112,
+      "market_segment": "Groups",
+      "lead_time_bucket": "0-7 days",
+      "cancellation_rate_pct": 17.53,
+      "gross_booked_revenue_eur": 119992.17,
+      "canceled_revenue_eur": 18565.85,
+      "revenue_leakage_pct": 15.47,
+      "avg_adr_eur": 74.3,
+      "non_refund_share_pct": 6.1
+    },
+    {
+      "total_bookings": 185,
+      "canceled_bookings": 38,
+      "market_segment": "Aviation",
+      "lead_time_bucket": "0-7 days",
+      "cancellation_rate_pct": 20.54,
+      "gross_booked_revenue_eur": 58585.36,
+      "canceled_revenue_eur": 10597.0,
+      "revenue_leakage_pct": 18.09,
+      "avg_adr_eur": 102.96,
+      "non_refund_share_pct": 0.0
+    }
+  ],
+  "excluded_small_sample_cells": [
+    {
+      "total_bookings": 47,
+      "canceled_bookings": 23,
+      "market_segment": "Corporate",
+      "lead_time_bucket": "181+ days",
+      "cancellation_rate_pct": 48.94,
+      "canceled_revenue_eur": 8623.0
+    },
+    {
+      "total_bookings": 46,
+      "canceled_bookings": 13,
+      "market_segment": "Aviation",
+      "lead_time_bucket": "8-30 days",
+      "cancellation_rate_pct": 28.26,
+      "canceled_revenue_eur": 5981.0
+    },
+    {
+      "total_bookings": 18,
+      "canceled_bookings": 3,
+      "market_segment": "Complementary",
+      "lead_time_bucket": "31-90 days",
+      "cancellation_rate_pct": 16.67,
+      "canceled_revenue_eur": 186.99
+    },
+    {
+      "total_bookings": 13,
+      "canceled_bookings": 2,
+      "market_segment": "Complementary",
+      "lead_time_bucket": "8-30 days",
+      "cancellation_rate_pct": 15.38,
+      "canceled_revenue_eur": 83.0
+    },
+    {
+      "total_bookings": 2,
+      "canceled_bookings": 0,
+      "market_segment": "Complementary",
+      "lead_time_bucket": "91-180 days",
+      "cancellation_rate_pct": 0.0,
+      "canceled_revenue_eur": 0
+    },
+    {
+      "total_bookings": 3,
+      "canceled_bookings": 0,
+      "market_segment": "Complementary",
+      "lead_time_bucket": "181+ days",
+      "cancellation_rate_pct": 0.0,
+      "canceled_revenue_eur": 0
+    },
+    {
+      "total_bookings": 27,
+      "canceled_bookings": 0,
+      "market_segment": "Complementary",
+      "lead_time_bucket": "0-7 days",
+      "cancellation_rate_pct": 0.0,
+      "canceled_revenue_eur": 0
+    }
+  ]
+}

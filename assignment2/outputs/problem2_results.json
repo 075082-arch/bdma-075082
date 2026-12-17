@@ -1,0 +1,264 @@
+{
+  "problem": "Problem 2 - Realized Stay Yield & Measurement Distortion Across Segments and Guest Loyalty",
+  "floors_applied": {
+    "pipeline_2a_min_checkouts": 100,
+    "pipeline_2b_min_checkouts": 50
+  },
+  "reconciliation_check": {
+    "completed_paid_stays_macro": 73388,
+    "completed_paid_stays_by_cohort": 73388,
+    "reconciles": true
+  },
+  "pipeline_2a_measurement_distortion": [
+    {
+      "total_paid_bookings": 56089,
+      "completed_checkouts": 35370,
+      "market_segment": "Online TA",
+      "checkout_conversion_pct": 63.06,
+      "total_realized_revenue_eur": 13707139.09,
+      "revenue_realization_pct": 57.27,
+      "naive_avg_booked_value_all_eur": 426.73,
+      "avg_realized_per_checkout_eur": 387.54,
+      "expected_realized_per_booking_eur": 244.38,
+      "naive_overstatement_eur": 182.35
+    },
+    {
+      "total_paid_bookings": 23884,
+      "completed_checkouts": 15614,
+      "market_segment": "Offline TA/TO",
+      "checkout_conversion_pct": 65.37,
+      "total_realized_revenue_eur": 5659291.94,
+      "revenue_realization_pct": 69.47,
+      "naive_avg_booked_value_all_eur": 341.08,
+      "avg_realized_per_checkout_eur": 362.45,
+      "expected_realized_per_booking_eur": 236.95,
+      "naive_overstatement_eur": 104.13
+    },
+    {
+      "total_paid_bookings": 12361,
+      "completed_checkouts": 10458,
+      "market_segment": "Direct",
+      "checkout_conversion_pct": 84.6,
+      "total_realized_revenue_eur": 4097842.4,
+      "revenue_realization_pct": 80.49,
+      "naive_avg_booked_value_all_eur": 411.88,
+      "avg_realized_per_checkout_eur": 391.84,
+      "expected_realized_per_booking_eur": 331.51,
+      "naive_overstatement_eur": 80.37
+    },
+    {
+      "total_paid_bookings": 19557,
+      "completed_checkouts": 7484,
+      "market_segment": "Groups",
+      "checkout_conversion_pct": 38.27,
+      "total_realized_revenue_eur": 1869129.52,
+      "revenue_realization_pct": 40.03,
+      "naive_avg_booked_value_all_eur": 238.77,
+      "avg_realized_per_checkout_eur": 249.75,
+      "expected_realized_per_booking_eur": 95.57,
+      "naive_overstatement_eur": 143.2
+    },
+    {
+      "total_paid_bookings": 5211,
+      "completed_checkouts": 4224,
+      "market_segment": "Corporate",
+      "checkout_conversion_pct": 81.06,
+      "total_realized_revenue_eur": 577892.19,
+      "revenue_realization_pct": 74.64,
+      "naive_avg_booked_value_all_eur": 148.58,
+      "avg_realized_per_checkout_eur": 136.81,
+      "expected_realized_per_booking_eur": 110.9,
+      "naive_overstatement_eur": 37.69
+    },
+    {
+      "total_paid_bookings": 231,
+      "completed_checkouts": 180,
+      "market_segment": "Aviation",
+      "checkout_conversion_pct": 77.92,
+      "total_realized_revenue_eur": 70868.36,
+      "revenue_realization_pct": 81.04,
+      "naive_avg_booked_value_all_eur": 378.56,
+      "avg_realized_per_checkout_eur": 393.71,
+      "expected_realized_per_booking_eur": 306.79,
+      "naive_overstatement_eur": 71.77
+    }
+  ],
+  "pipeline_2b_macro_repeat_vs_first_time": [
+    {
+      "completed_stays": 70646,
+      "guest_type": "First-Time Guest",
+      "total_realized_revenue_eur": 25502366.63,
+      "avg_realized_stay_value_eur": 360.99,
+      "avg_adr_eur": 103.46,
+      "avg_nights": 3.49,
+      "avg_special_requests": 0.72
+    },
+    {
+      "completed_stays": 2742,
+      "guest_type": "Repeat Guest",
+      "total_realized_revenue_eur": 484609.4,
+      "avg_realized_stay_value_eur": 176.74,
+      "avg_adr_eur": 74.68,
+      "avg_nights": 2.08,
+      "avg_special_requests": 0.67
+    }
+  ],
+  "pipeline_2b_ranked_cohorts": [
+    {
+      "completed_stays": 130,
+      "market_segment": "Aviation",
+      "guest_type": "First-Time Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 55306.36,
+      "avg_realized_stay_value_eur": 425.43,
+      "avg_adr_eur": 101.54,
+      "avg_nights": 4.16,
+      "room_change_rate_pct": 9.23
+    },
+    {
+      "completed_stays": 9805,
+      "market_segment": "Direct",
+      "guest_type": "First-Time Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 3911328.44,
+      "avg_realized_stay_value_eur": 398.91,
+      "avg_adr_eur": 117.96,
+      "avg_nights": 3.15,
+      "room_change_rate_pct": 17.85
+    },
+    {
+      "completed_stays": 34929,
+      "market_segment": "Online TA",
+      "guest_type": "First-Time Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 13617638.5,
+      "avg_realized_stay_value_eur": 389.87,
+      "avg_adr_eur": 115.39,
+      "avg_nights": 3.37,
+      "room_change_rate_pct": 14.01
+    },
+    {
+      "completed_stays": 15409,
+      "market_segment": "Offline TA/TO",
+      "guest_type": "First-Time Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 5615221.3,
+      "avg_realized_stay_value_eur": 364.41,
+      "avg_adr_eur": 85.25,
+      "avg_nights": 4.34,
+      "room_change_rate_pct": 21.12
+    },
+    {
+      "completed_stays": 50,
+      "market_segment": "Aviation",
+      "guest_type": "Repeat Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 15562.0,
+      "avg_realized_stay_value_eur": 311.24,
+      "avg_adr_eur": 104.08,
+      "avg_nights": 3.02,
+      "room_change_rate_pct": 6.0
+    },
+    {
+      "completed_stays": 653,
+      "market_segment": "Direct",
+      "guest_type": "Repeat Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 186513.96,
+      "avg_realized_stay_value_eur": 285.63,
+      "avg_adr_eur": 89.21,
+      "avg_nights": 2.61,
+      "room_change_rate_pct": 28.18
+    },
+    {
+      "completed_stays": 7446,
+      "market_segment": "Groups",
+      "guest_type": "First-Time Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 1860315.95,
+      "avg_realized_stay_value_eur": 249.84,
+      "avg_adr_eur": 79.42,
+      "avg_nights": 3.24,
+      "room_change_rate_pct": 22.31
+    },
+    {
+      "completed_stays": 205,
+      "market_segment": "Offline TA/TO",
+      "guest_type": "Repeat Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 44070.64,
+      "avg_realized_stay_value_eur": 214.98,
+      "avg_adr_eur": 64.72,
+      "avg_nights": 2.82,
+      "room_change_rate_pct": 29.27
+    },
+    {
+      "completed_stays": 441,
+      "market_segment": "Online TA",
+      "guest_type": "Repeat Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 89500.59,
+      "avg_realized_stay_value_eur": 202.95,
+      "avg_adr_eur": 84.74,
+      "avg_nights": 2.13,
+      "room_change_rate_pct": 28.12
+    },
+    {
+      "completed_stays": 2874,
+      "market_segment": "Corporate",
+      "guest_type": "First-Time Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 438163.55,
+      "avg_realized_stay_value_eur": 152.46,
+      "avg_adr_eur": 70.24,
+      "avg_nights": 2.18,
+      "room_change_rate_pct": 32.85
+    },
+    {
+      "completed_stays": 1350,
+      "market_segment": "Corporate",
+      "guest_type": "Repeat Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 139728.64,
+      "avg_realized_stay_value_eur": 103.5,
+      "avg_adr_eur": 64.35,
+      "avg_nights": 1.63,
+      "room_change_rate_pct": 29.41
+    },
+    {
+      "completed_stays": 53,
+      "market_segment": "Complementary",
+      "guest_type": "First-Time Guest",
+      "meets_volume_floor": true,
+      "total_realized_revenue_eur": 4392.53,
+      "avg_realized_stay_value_eur": 82.88,
+      "avg_adr_eur": 32.93,
+      "avg_nights": 2.51,
+      "room_change_rate_pct": 41.51
+    }
+  ],
+  "pipeline_2b_excluded_below_floor": [
+    {
+      "completed_stays": 38,
+      "market_segment": "Groups",
+      "guest_type": "Repeat Guest",
+      "meets_volume_floor": false,
+      "total_realized_revenue_eur": 8813.57,
+      "avg_realized_stay_value_eur": 231.94,
+      "avg_adr_eur": 93.36,
+      "avg_nights": 2.74,
+      "room_change_rate_pct": 18.42
+    },
+    {
+      "completed_stays": 5,
+      "market_segment": "Complementary",
+      "guest_type": "Repeat Guest",
+      "meets_volume_floor": false,
+      "total_realized_revenue_eur": 420.0,
+      "avg_realized_stay_value_eur": 84.0,
+      "avg_adr_eur": 48.68,
+      "avg_nights": 2.4,
+      "room_change_rate_pct": 20.0
+    }
+  ]
+}

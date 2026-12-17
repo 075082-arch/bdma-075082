@@ -1,0 +1,34 @@
+{
+  "source": "Kaggle - Hotel Booking Demand (Antonio, de Almeida, & Nunes, 2019, CC BY 4.0)",
+  "raw_row_count": 119390,
+  "checks": {
+    "duplicates": {
+      "exact_duplicate_rows_found": 31994,
+      "action": "RETAINED",
+      "reason": "Dataset has no unique booking_id column. Identical rows frequently represent legitimate multi-room group or travel-agent bookings made on the same day. Dropping them without a natural primary key would artificially understate room demand."
+    },
+    "missing_and_placeholders": {
+      "children_nulls_imputed_to_zero": 4,
+      "country_nulls_labeled_unknown": 488,
+      "market_segment_undefined_set_to_null": 2,
+      "distribution_channel_undefined_set_to_null": 5,
+      "meal_undefined_standardized_to_SC": 1169
+    },
+    "validity_and_outliers": {
+      "removed_zero_guest_rows": 180,
+      "removed_negative_adr_rows": 1,
+      "removed_extreme_adr_outlier_over_5000": 1,
+      "retained_zero_adr_complimentary_rows": 1810,
+      "retained_zero_night_rows": 645,
+      "outlier_justification": "One record had ADR = 5400 EUR (next highest in 119k rows is ~510 EUR), indicating a decimal/entry error. One record had negative ADR (-6.38 EUR). Zero-guest rows cannot represent valid occupancy. Zero-ADR rows were RETAINED and flagged because hotels legitimately issue complimentary/loyalty stays."
+    }
+  },
+  "clean_row_count": 119208,
+  "rows_removed_total": 182,
+  "reconciliation_targets": {
+    "expected_document_count": 119208,
+    "expected_total_booking_value_eur": 42708813.15,
+    "expected_canceled_count": 44198,
+    "expected_completed_checkout_count": 75010
+  }
+}
