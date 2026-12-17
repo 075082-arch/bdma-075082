@@ -1,0 +1,17 @@
+# Credentials & environment secrets (NEVER commit!)
+.env
+.env.local
+*.env
+
+# Python & IDE caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS & Office temp files
+.DS_Store
+Thumbs.db
+~$*
+node_modules/
