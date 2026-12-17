@@ -1,0 +1,131 @@
+
+--- QUERY 1: Filter + Projection + Sort (Delivered Zomato Orders > INR 1000) ---
+[
+  {
+    "_id": "ORD_1239",
+    "customer_id": "CUST_022",
+    "delivery_time_mins": 59,
+    "total_amount_inr": 2190
+  },
+  {
+    "_id": "ORD_1114",
+    "customer_id": "CUST_086",
+    "delivery_time_mins": 27,
+    "total_amount_inr": 2040
+  },
+  {
+    "_id": "ORD_1488",
+    "customer_id": "CUST_139",
+    "delivery_time_mins": 52,
+    "total_amount_inr": 1980
+  },
+  {
+    "_id": "ORD_1107",
+    "customer_id": "CUST_051",
+    "delivery_time_mins": 46,
+    "total_amount_inr": 1940
+  },
+  {
+    "_id": "ORD_1139",
+    "customer_id": "CUST_076",
+    "delivery_time_mins": 28,
+    "total_amount_inr": 1920
+  }
+]
+
+--- QUERY 2: Count Documents (Cancelled Orders) ---
+Cancelled Orders Count: 46
+
+--- QUERY 3: Embedded Array Query (Orders with 'Tandoori Chaap') ---
+[
+  {
+    "_id": "ORD_1001",
+    "channel": "Zomato",
+    "items": [
+      {
+        "item_name": "Tandoori Chaap"
+      },
+      {
+        "item_name": "Chilli Paneer"
+      }
+    ],
+    "total_amount_inr": 1120
+  },
+  {
+    "_id": "ORD_1008",
+    "channel": "Swiggy",
+    "items": [
+      {
+        "item_name": "Hakka Noodles"
+      },
+      {
+        "item_name": "Tandoori Chaap"
+      }
+    ],
+    "total_amount_inr": 820
+  },
+  {
+    "_id": "ORD_1009",
+    "channel": "Zomato",
+    "items": [
+      {
+        "item_name": "Chilli Paneer"
+      },
+      {
+        "item_name": "Tandoori Chaap"
+      },
+      {
+        "item_name": "Hakka Noodles"
+      }
+    ],
+    "total_amount_inr": 870
+  },
+  {
+    "_id": "ORD_1013",
+    "channel": "Zomato",
+    "items": [
+      {
+        "item_name": "Tandoori Chaap"
+      },
+      {
+        "item_name": "Paneer Tikka"
+      },
+      {
+        "item_name": "Hakka Noodles"
+      }
+    ],
+    "total_amount_inr": 1310
+  },
+  {
+    "_id": "ORD_1023",
+    "channel": "Takeaway",
+    "items": [
+      {
+        "item_name": "Tandoori Chaap"
+      },
+      {
+        "item_name": "Hakka Noodles"
+      }
+    ],
+    "total_amount_inr": 600
+  }
+]
+
+--- QUERY 4: Referenced Join ($lookup Revenue by Customer Loyalty Tier) ---
+[
+  {
+    "_id": "Bronze",
+    "total_revenue_inr": 158560,
+    "order_count": 167
+  },
+  {
+    "_id": "Gold",
+    "total_revenue_inr": 141140,
+    "order_count": 154
+  },
+  {
+    "_id": "Silver",
+    "total_revenue_inr": 92850,
+    "order_count": 105
+  }
+]

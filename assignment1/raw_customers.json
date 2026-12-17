@@ -1,0 +1,1052 @@
+[
+  {
+    "_id": "CUST_001",
+    "name": "Customer 1",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-05-21"
+  },
+  {
+    "_id": "CUST_002",
+    "name": "Customer 2",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-03-13"
+  },
+  {
+    "_id": "CUST_003",
+    "name": "Customer 3",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-10-07"
+  },
+  {
+    "_id": "CUST_004",
+    "name": "Customer 4",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-08-05"
+  },
+  {
+    "_id": "CUST_005",
+    "name": "Customer 5",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-02-17"
+  },
+  {
+    "_id": "CUST_006",
+    "name": "Customer 6",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-09-16"
+  },
+  {
+    "_id": "CUST_007",
+    "name": "Customer 7",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-04-12"
+  },
+  {
+    "_id": "CUST_008",
+    "name": "Customer 8",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-08-18"
+  },
+  {
+    "_id": "CUST_009",
+    "name": "Customer 9",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-03-23"
+  },
+  {
+    "_id": "CUST_010",
+    "name": "Customer 10",
+    "city": "Gurugram",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-05-23"
+  },
+  {
+    "_id": "CUST_011",
+    "name": "Customer 11",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-06-22"
+  },
+  {
+    "_id": "CUST_012",
+    "name": "Customer 12",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-07-14"
+  },
+  {
+    "_id": "CUST_013",
+    "name": "Customer 13",
+    "city": "Delhi",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-06-26"
+  },
+  {
+    "_id": "CUST_014",
+    "name": "Customer 14",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-08-24"
+  },
+  {
+    "_id": "CUST_015",
+    "name": "Customer 15",
+    "city": "Delhi",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-02-10"
+  },
+  {
+    "_id": "CUST_016",
+    "name": "Customer 16",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-11-13"
+  },
+  {
+    "_id": "CUST_017",
+    "name": "Customer 17",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-04-09"
+  },
+  {
+    "_id": "CUST_018",
+    "name": "Customer 18",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-12-05"
+  },
+  {
+    "_id": "CUST_019",
+    "name": "Customer 19",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-02-10"
+  },
+  {
+    "_id": "CUST_020",
+    "name": "Customer 20",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-07-14"
+  },
+  {
+    "_id": "CUST_021",
+    "name": "Customer 21",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-11-22"
+  },
+  {
+    "_id": "CUST_022",
+    "name": "Customer 22",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-07-09"
+  },
+  {
+    "_id": "CUST_023",
+    "name": "Customer 23",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-12-10"
+  },
+  {
+    "_id": "CUST_024",
+    "name": "Customer 24",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-12-16"
+  },
+  {
+    "_id": "CUST_025",
+    "name": "Customer 25",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-11-22"
+  },
+  {
+    "_id": "CUST_026",
+    "name": "Customer 26",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-05-06"
+  },
+  {
+    "_id": "CUST_027",
+    "name": "Customer 27",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-07-14"
+  },
+  {
+    "_id": "CUST_028",
+    "name": "Customer 28",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-12-19"
+  },
+  {
+    "_id": "CUST_029",
+    "name": "Customer 29",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-06-16"
+  },
+  {
+    "_id": "CUST_030",
+    "name": "Customer 30",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-01-17"
+  },
+  {
+    "_id": "CUST_031",
+    "name": "Customer 31",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-05-18"
+  },
+  {
+    "_id": "CUST_032",
+    "name": "Customer 32",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-10-18"
+  },
+  {
+    "_id": "CUST_033",
+    "name": "Customer 33",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-12-02"
+  },
+  {
+    "_id": "CUST_034",
+    "name": "Customer 34",
+    "city": "Gurugram",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-11-26"
+  },
+  {
+    "_id": "CUST_035",
+    "name": "Customer 35",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-05-16"
+  },
+  {
+    "_id": "CUST_036",
+    "name": "Customer 36",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-10-15"
+  },
+  {
+    "_id": "CUST_037",
+    "name": "Customer 37",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-10-27"
+  },
+  {
+    "_id": "CUST_038",
+    "name": "Customer 38",
+    "city": "Gurugram",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-07-24"
+  },
+  {
+    "_id": "CUST_039",
+    "name": "Customer 39",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-03-12"
+  },
+  {
+    "_id": "CUST_040",
+    "name": "Customer 40",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-01-25"
+  },
+  {
+    "_id": "CUST_041",
+    "name": "Customer 41",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-11-18"
+  },
+  {
+    "_id": "CUST_042",
+    "name": "Customer 42",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-08-05"
+  },
+  {
+    "_id": "CUST_043",
+    "name": "Customer 43",
+    "city": "Delhi",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-07-15"
+  },
+  {
+    "_id": "CUST_044",
+    "name": "Customer 44",
+    "city": "Gurugram",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-05-09"
+  },
+  {
+    "_id": "CUST_045",
+    "name": "Customer 45",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-02-28"
+  },
+  {
+    "_id": "CUST_046",
+    "name": "Customer 46",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-06-24"
+  },
+  {
+    "_id": "CUST_047",
+    "name": "Customer 47",
+    "city": "Delhi",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-08-11"
+  },
+  {
+    "_id": "CUST_048",
+    "name": "Customer 48",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-01-02"
+  },
+  {
+    "_id": "CUST_049",
+    "name": "Customer 49",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-04-02"
+  },
+  {
+    "_id": "CUST_050",
+    "name": "Customer 50",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-06-02"
+  },
+  {
+    "_id": "CUST_051",
+    "name": "Customer 51",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-07-11"
+  },
+  {
+    "_id": "CUST_052",
+    "name": "Customer 52",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-09-29"
+  },
+  {
+    "_id": "CUST_053",
+    "name": "Customer 53",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-06-15"
+  },
+  {
+    "_id": "CUST_054",
+    "name": "Customer 54",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-02-27"
+  },
+  {
+    "_id": "CUST_055",
+    "name": "Customer 55",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-05-03"
+  },
+  {
+    "_id": "CUST_056",
+    "name": "Customer 56",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-10-18"
+  },
+  {
+    "_id": "CUST_057",
+    "name": "Customer 57",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-09-06"
+  },
+  {
+    "_id": "CUST_058",
+    "name": "Customer 58",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-03-06"
+  },
+  {
+    "_id": "CUST_059",
+    "name": "Customer 59",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-09-01"
+  },
+  {
+    "_id": "CUST_060",
+    "name": "Customer 60",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-09-28"
+  },
+  {
+    "_id": "CUST_061",
+    "name": "Customer 61",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-10-04"
+  },
+  {
+    "_id": "CUST_062",
+    "name": "Customer 62",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-06-09"
+  },
+  {
+    "_id": "CUST_063",
+    "name": "Customer 63",
+    "city": "Gurugram",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-11-29"
+  },
+  {
+    "_id": "CUST_064",
+    "name": "Customer 64",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-09-22"
+  },
+  {
+    "_id": "CUST_065",
+    "name": "Customer 65",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-05-07"
+  },
+  {
+    "_id": "CUST_066",
+    "name": "Customer 66",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-06-23"
+  },
+  {
+    "_id": "CUST_067",
+    "name": "Customer 67",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-10-11"
+  },
+  {
+    "_id": "CUST_068",
+    "name": "Customer 68",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-04-23"
+  },
+  {
+    "_id": "CUST_069",
+    "name": "Customer 69",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-12-29"
+  },
+  {
+    "_id": "CUST_070",
+    "name": "Customer 70",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-02-04"
+  },
+  {
+    "_id": "CUST_071",
+    "name": "Customer 71",
+    "city": "Delhi",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-02-06"
+  },
+  {
+    "_id": "CUST_072",
+    "name": "Customer 72",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-12-09"
+  },
+  {
+    "_id": "CUST_073",
+    "name": "Customer 73",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-10-04"
+  },
+  {
+    "_id": "CUST_074",
+    "name": "Customer 74",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-10-20"
+  },
+  {
+    "_id": "CUST_075",
+    "name": "Customer 75",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-08-31"
+  },
+  {
+    "_id": "CUST_076",
+    "name": "Customer 76",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-02-18"
+  },
+  {
+    "_id": "CUST_077",
+    "name": "Customer 77",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-08-09"
+  },
+  {
+    "_id": "CUST_078",
+    "name": "Customer 78",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-07-30"
+  },
+  {
+    "_id": "CUST_079",
+    "name": "Customer 79",
+    "city": "Gurugram",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-01-28"
+  },
+  {
+    "_id": "CUST_080",
+    "name": "Customer 80",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-07-26"
+  },
+  {
+    "_id": "CUST_081",
+    "name": "Customer 81",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-05-08"
+  },
+  {
+    "_id": "CUST_082",
+    "name": "Customer 82",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-10-02"
+  },
+  {
+    "_id": "CUST_083",
+    "name": "Customer 83",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-08-05"
+  },
+  {
+    "_id": "CUST_084",
+    "name": "Customer 84",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-08-25"
+  },
+  {
+    "_id": "CUST_085",
+    "name": "Customer 85",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-08-15"
+  },
+  {
+    "_id": "CUST_086",
+    "name": "Customer 86",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-11-30"
+  },
+  {
+    "_id": "CUST_087",
+    "name": "Customer 87",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-05-02"
+  },
+  {
+    "_id": "CUST_088",
+    "name": "Customer 88",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-09-06"
+  },
+  {
+    "_id": "CUST_089",
+    "name": "Customer 89",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-07-25"
+  },
+  {
+    "_id": "CUST_090",
+    "name": "Customer 90",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-07-14"
+  },
+  {
+    "_id": "CUST_091",
+    "name": "Customer 91",
+    "city": "Delhi",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-05-16"
+  },
+  {
+    "_id": "CUST_092",
+    "name": "Customer 92",
+    "city": "Gurugram",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-08-05"
+  },
+  {
+    "_id": "CUST_093",
+    "name": "Customer 93",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-04-08"
+  },
+  {
+    "_id": "CUST_094",
+    "name": "Customer 94",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-01-30"
+  },
+  {
+    "_id": "CUST_095",
+    "name": "Customer 95",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-06-10"
+  },
+  {
+    "_id": "CUST_096",
+    "name": "Customer 96",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-10-27"
+  },
+  {
+    "_id": "CUST_097",
+    "name": "Customer 97",
+    "city": "Gurugram",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-09-29"
+  },
+  {
+    "_id": "CUST_098",
+    "name": "Customer 98",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-09-18"
+  },
+  {
+    "_id": "CUST_099",
+    "name": "Customer 99",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-02-05"
+  },
+  {
+    "_id": "CUST_100",
+    "name": "Customer 100",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-05-01"
+  },
+  {
+    "_id": "CUST_101",
+    "name": "Customer 101",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-10-19"
+  },
+  {
+    "_id": "CUST_102",
+    "name": "Customer 102",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-11-01"
+  },
+  {
+    "_id": "CUST_103",
+    "name": "Customer 103",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-02-11"
+  },
+  {
+    "_id": "CUST_104",
+    "name": "Customer 104",
+    "city": "Gurugram",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-10-26"
+  },
+  {
+    "_id": "CUST_105",
+    "name": "Customer 105",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-04-15"
+  },
+  {
+    "_id": "CUST_106",
+    "name": "Customer 106",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-05-16"
+  },
+  {
+    "_id": "CUST_107",
+    "name": "Customer 107",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-12-10"
+  },
+  {
+    "_id": "CUST_108",
+    "name": "Customer 108",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-06-11"
+  },
+  {
+    "_id": "CUST_109",
+    "name": "Customer 109",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-08-23"
+  },
+  {
+    "_id": "CUST_110",
+    "name": "Customer 110",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-10-03"
+  },
+  {
+    "_id": "CUST_111",
+    "name": "Customer 111",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-05-16"
+  },
+  {
+    "_id": "CUST_112",
+    "name": "Customer 112",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-02-05"
+  },
+  {
+    "_id": "CUST_113",
+    "name": "Customer 113",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-05-26"
+  },
+  {
+    "_id": "CUST_114",
+    "name": "Customer 114",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-10-06"
+  },
+  {
+    "_id": "CUST_115",
+    "name": "Customer 115",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-12-01"
+  },
+  {
+    "_id": "CUST_116",
+    "name": "Customer 116",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-10-11"
+  },
+  {
+    "_id": "CUST_117",
+    "name": "Customer 117",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-02-23"
+  },
+  {
+    "_id": "CUST_118",
+    "name": "Customer 118",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-03-01"
+  },
+  {
+    "_id": "CUST_119",
+    "name": "Customer 119",
+    "city": "Delhi",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-10-11"
+  },
+  {
+    "_id": "CUST_120",
+    "name": "Customer 120",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-05-25"
+  },
+  {
+    "_id": "CUST_121",
+    "name": "Customer 121",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-06-25"
+  },
+  {
+    "_id": "CUST_122",
+    "name": "Customer 122",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-11-21"
+  },
+  {
+    "_id": "CUST_123",
+    "name": "Customer 123",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-09-08"
+  },
+  {
+    "_id": "CUST_124",
+    "name": "Customer 124",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-02-17"
+  },
+  {
+    "_id": "CUST_125",
+    "name": "Customer 125",
+    "city": "Gurugram",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-01-23"
+  },
+  {
+    "_id": "CUST_126",
+    "name": "Customer 126",
+    "city": "Delhi",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-03-08"
+  },
+  {
+    "_id": "CUST_127",
+    "name": "Customer 127",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-08-15"
+  },
+  {
+    "_id": "CUST_128",
+    "name": "Customer 128",
+    "city": "Gurugram",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-01-05"
+  },
+  {
+    "_id": "CUST_129",
+    "name": "Customer 129",
+    "city": "Delhi",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-12-20"
+  },
+  {
+    "_id": "CUST_130",
+    "name": "Customer 130",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-01-19"
+  },
+  {
+    "_id": "CUST_131",
+    "name": "Customer 131",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-10-10"
+  },
+  {
+    "_id": "CUST_132",
+    "name": "Customer 132",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-03-07"
+  },
+  {
+    "_id": "CUST_133",
+    "name": "Customer 133",
+    "city": "Delhi",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-07-06"
+  },
+  {
+    "_id": "CUST_134",
+    "name": "Customer 134",
+    "city": "Delhi",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-04-18"
+  },
+  {
+    "_id": "CUST_135",
+    "name": "Customer 135",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-02-22"
+  },
+  {
+    "_id": "CUST_136",
+    "name": "Customer 136",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-07-28"
+  },
+  {
+    "_id": "CUST_137",
+    "name": "Customer 137",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-03-25"
+  },
+  {
+    "_id": "CUST_138",
+    "name": "Customer 138",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-01-13"
+  },
+  {
+    "_id": "CUST_139",
+    "name": "Customer 139",
+    "city": "Noida",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-06-20"
+  },
+  {
+    "_id": "CUST_140",
+    "name": "Customer 140",
+    "city": "Gurugram",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-05-08"
+  },
+  {
+    "_id": "CUST_141",
+    "name": "Customer 141",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-12-26"
+  },
+  {
+    "_id": "CUST_142",
+    "name": "Customer 142",
+    "city": "Delhi",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-01-20"
+  },
+  {
+    "_id": "CUST_143",
+    "name": "Customer 143",
+    "city": "Gurugram",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-04-13"
+  },
+  {
+    "_id": "CUST_144",
+    "name": "Customer 144",
+    "city": "Gurugram",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-06-06"
+  },
+  {
+    "_id": "CUST_145",
+    "name": "Customer 145",
+    "city": "Noida",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-01-13"
+  },
+  {
+    "_id": "CUST_146",
+    "name": "Customer 146",
+    "city": "Noida",
+    "loyalty_tier": "Silver",
+    "signup_date": "2025-06-18"
+  },
+  {
+    "_id": "CUST_147",
+    "name": "Customer 147",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-05-23"
+  },
+  {
+    "_id": "CUST_148",
+    "name": "Customer 148",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-09-18"
+  },
+  {
+    "_id": "CUST_149",
+    "name": "Customer 149",
+    "city": "Gurugram",
+    "loyalty_tier": "Gold",
+    "signup_date": "2025-10-02"
+  },
+  {
+    "_id": "CUST_150",
+    "name": "Customer 150",
+    "city": "Ghaziabad",
+    "loyalty_tier": "Bronze",
+    "signup_date": "2025-03-01"
+  }
+]
